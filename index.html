@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ព័ត៌មានយានជំនិះ / Registered Vehicle Information</title>
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Battambang', 'Roboto', sans-serif;
+      background-color: #f8f9fa;
+      color: #222;
+    }
+    .header {
+      background-color: #0b4f8a;
+      color: #fff;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+    }
+    .header-text h1 {
+      font-size: 18px;
+      line-height: 1.4;
+      font-weight: 700;
+    }
+    .header-text p {
+      font-size: 13px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500;
+    }
+    .subheader {
+      background-color: #0a365c;
+      color: #fff;
+      padding: 12px 16px;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 500px;
+      margin: 18px auto;
+      padding: 0 16px 30px;
+    }
+    .lang-tabs {
+      display: flex;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      background: #fff;
+    }
+    .lang-btn {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      background: #fff;
+      color: #333;
+      font-size: 15px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background-color: #2b6cb0;
+      color: #fff;
+      font-weight: 700;
+    }
+    .plate-title {
+      text-align: center;
+      color: #1f538d;
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1.5px solid #2b6cb0;
+      background: #fff;
+      margin-bottom: 18px;
+    }
+    .info-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 15px;
+    }
+    .info-table tr:last-child td {
+      border-bottom: none;
+    }
+    .info-table td:first-child {
+      width: 44%;
+      color: #333;
+    }
+    .notice-box {
+      background-color: #f8d7da;
+      color: #842029;
+      padding: 14px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <!-- បើមានរូប Logo សូម upload ដាក់ឈ្មោះ logo.png ក្នុង Repository ដូចគ្នា -->
+    <img src="logo.png" alt="Logo" class="logo" onerror="this.style.display='none'">
+    <div class="header-text">
+      <h1>ក្រសួងសាធារណការ និងដឹកជញ្ជូន</h1>
+      <p>Ministry of Public Works and Transport</p>
+    </div>
+  </div>
+
+  <div class="subheader" id="subheader-km">ព័ត៌មានយានជំនិះដែលបានចុះបញ្ជី</div>
+  <div class="subheader hidden" id="subheader-en">Registered Vehicle Information</div>
+
+  <div class="container">
+    <div class="lang-tabs">
+      <button class="lang-btn active" id="btn-km" onclick="setLang('km')">ភាសាខ្មែរ</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- ទំព័រភាសាខ្មែរ -->
+    <div id="content-km">
+      <div class="plate-title">ភ្នំពេញ 1IU-7584</div>
+      <table class="info-table">
+        <tr><td>ផ្លាកលេខ</td><td>ភ្នំពេញ 1IU-7584</td></tr>
+        <tr><td>ម៉ាក</td><td>HONDA VARIO</td></tr>
+        <tr><td>ប្រភេទ</td><td>ទោចក្រយានយន្ត</td></tr>
+        <tr><td>ពណ៌</td><td>ខ្មៅ</td></tr>
+        <tr><td>លេខម៉ាស៊ីន</td><td>JM51E*****2728</td></tr>
+        <tr><td>លេខតួ</td><td>MH1JM511*****3051</td></tr>
+        <tr><td>កម្លាំងម៉ាស៊ីន</td><td>NIL</td></tr>
+        <tr><td>ទំហំស៊ីឡាំង</td><td>125</td></tr>
+        <tr><td>ឆ្នាំផលិត</td><td>2020</td></tr>
+      </table>
+      <div class="notice-box">
+        អ្នកក្លែងព័ត៌មាន QR Code នៃបណ្ណសម្គាល់យានយន្ត នឹងត្រូវផ្តន្ទាទោសតាមច្បាប់
+      </div>
+    </div>
+
+    <!-- ទំព័រភាសាអង់គ្លេស -->
+    <div id="content-en" class="hidden">
+      <div class="plate-title">Phnom Penh 1IU-7584</div>
+      <table class="info-table">
+        <tr><td>Plate Number</td><td>Phnom Penh 1IU-7584</td></tr>
+        <tr><td>Brand</td><td>HONDA VARIO</td></tr>
+        <tr><td>Vehicle Type</td><td>Motorcycle</td></tr>
+        <tr><td>Color</td><td>Black</td></tr>
+        <tr><td>Engine Number</td><td>JM51E*****2728</td></tr>
+        <tr><td>Chassis Number</td><td>MH1JM511*****3051</td></tr>
+        <tr><td>Engine Power</td><td>NIL</td></tr>
+        <tr><td>Cylinder Capacity</td><td>125</td></tr>
+        <tr><td>Year of Manufacture</td><td>2020</td></tr>
+      </table>
+      <div class="notice-box">
+        Anyone who counterfeits the information in QR Code of this vehicle identification card will be convicted by law
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isKm = lang === 'km';
+      document.getElementById('content-km').classList.toggle('hidden', !isKm);
+      document.getElementById('subheader-km').classList.toggle('hidden', !isKm);
+      document.getElementById('content-en').classList.toggle('hidden', isKm);
+      document.getElementById('subheader-en').classList.toggle('hidden', isKm);
+      document.getElementById('btn-km').classList.toggle('active', isKm);
+      document.getElementById('btn-en').classList.toggle('active', !isKm);
+    }
+  </script>
+
+</body>
+</html>
